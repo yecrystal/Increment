@@ -1,0 +1,33 @@
+{
+  "aggregates": {
+    "causal": "b134e6756c7ef85e016893a1233b1fe6ce6370329e2d4cc3dececddec7bd5d4e",
+    "experiments": "ce3fd1b6a73c2ea5ac9252efb538b7669d72b61ed69e6323cd4ec1cb24dbdc79",
+    "targeting": "6aa7eb981229a9c5981dfbd5222ae62131089f2ed9a9a3adde2fb2a9821a2cf8"
+  },
+  "code_tree_sha256": "6c1e159d1e1cd2c55a71fc2000779acb4a91225defbbe7b38e9855afe9e22d90",
+  "configuration": {
+    "configs/experiment.yaml": "2fa4bf1c09372ab548ddd29de194af4a7b3e011b541eaa43fa18d622d2517426",
+    "configs/experiments.json": "122ab622d658ac2c6836480adede5adc82ba1e89758a9127d60659904ab1dda5",
+    "configs/simulation.yaml": "a93e7511e43e9e9fa264d5dc6da06a34a0d1baa52b558dcfb595ca2d62526853",
+    "configs/targeting.json": "1dadb46494666109759bb9777764e0fc46a2a5070274a33c937e8d43758b1128"
+  },
+  "lock_sha256": "bfa4cbdbf6253578b3d22bea8d8585cfe935fb04528a9788025317018949a2a8",
+  "packages": {
+    "dowhy": "0.12",
+    "duckdb": "2.0.1",
+    "econml": "0.17.1",
+    "increment": "0.1.0",
+    "networkx": "3.4.2",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "plotly": "7.2.0",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "streamlit": "1.68.0"
+  },
+  "python": "3.12.9",
+  "schema": 1,
+  "source_sha256": "0e5893329d8b93cefecc571777672028290ab69865718020c78c7284f291aece",
+  "split_lock_sha256": "c70f18268c26988c4723e42b14d71ec4ee40fd38af386f8e768e8b2ced360eaf"
+}

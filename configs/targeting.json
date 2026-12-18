@@ -1,0 +1,19 @@
+{
+  "version": "hillstrom-targeting-v1",
+  "seed": 239755,
+  "contrast": ["Mens E-Mail", "No E-Mail"],
+  "propensity": 0.5,
+  "forest_leaves": [80, 200],
+  "trees": 160,
+  "min_bin_arm": 100,
+  "bootstrap": 1000,
+  "bins": 5,
+  "value": 50.0,
+  "costs": [0.05, 0.50, 1.50],
+  "caps": [0.10, 0.20, 0.40],
+  "cost": 0.05,
+  "coverage": 0.20,
+  "selection": "Maximum validation Qini. Favor S over T on ties. Retain forest only if the lower paired 95% validation bootstrap bound versus the best logistic learner is positive. Use larger leaves on forest ties.",
+  "order": "Descending score then ascending SHA-256(seed:unit_id), then ascending ID.",
+  "decision": "Floor(cap times eligible count), restricted to positive predicted net value. Match random and conversion count. Report none and all as references."
+}

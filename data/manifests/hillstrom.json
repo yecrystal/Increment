@@ -1,0 +1,31 @@
+{
+  "assignment_counts": {
+    "Mens E-Mail": 21307,
+    "No E-Mail": 21306,
+    "Womens E-Mail": 21387
+  },
+  "bytes": 3964977,
+  "null_counts": {
+    "channel": 0,
+    "conversion": 0,
+    "history": 0,
+    "history_segment": 0,
+    "mens": 0,
+    "newbie": 0,
+    "recency": 0,
+    "segment": 0,
+    "spend": 0,
+    "visit": 0,
+    "womens": 0,
+    "zip_code": 0
+  },
+  "retrieved_utc": "2026-12-17T19:47:10.450995+00:00",
+  "rows": 64000,
+  "schema": "docs/data_dictionary.md",
+  "scope": "local challenge analysis only",
+  "sha256": "0e5893329d8b93cefecc571777672028290ab69865718020c78c7284f291aece",
+  "source": "hillstrom",
+  "terms_review": "2026-12-17",
+  "url": "http://www.minethatdata.com/Kevin_Hillstrom_MineThatData_E-MailAnalytics_DataMiningChallenge_2008.03.20.csv",
+  "version": "2008-03-20"
+}

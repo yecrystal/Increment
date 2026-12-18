@@ -1,0 +1,12 @@
+version: synthetic-ate-v1
+seed: 16087
+sample_sizes: [1000, 4000]
+repetitions: 100
+folds: 3
+reference_seed: 91204
+reference_n: 12000
+scenarios: [randomized, confounded, nonlinear, "null", rare, poor_overlap, hidden]
+min_ess_fraction: 0.40
+min_support: 0.01
+max_tail_fraction: 0.05
+clip_sensitivity: 0.15

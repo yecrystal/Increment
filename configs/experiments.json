@@ -1,0 +1,35 @@
+{
+  "version": "experiments-v1",
+  "historical_sample": "confirmatory",
+  "allocation": [1, 1, 1],
+  "srm_alpha": 0.01,
+  "smd_review": 0.1,
+  "seed": 7112026,
+  "assignment_salt": "increment-synthetic-demo-v1",
+  "planning": {
+    "baseline": 0.02, "mde": 0.005, "alpha": 0.025, "power": 0.80,
+    "ratio": 1, "sd_control": 8, "sd_treatment": 10, "mean_mde": 0.5,
+    "simulations": 20000
+  },
+  "resampling": {
+    "methods": "independent within-arm percentile bootstrap and two-sided fixed-count permutation under sharp null, both outcomes, supplementary only",
+    "replicates": 4999,
+    "simulation_trials": 500,
+    "simulation_draws": 499,
+    "simulation_sizes": [100, 1000],
+    "control": 0.03,
+    "treatments": [0.03, 0.05]
+  },
+  "adjustment": {
+    "outcomes": ["conversion", "spend"],
+    "cuped": "history",
+    "slope": "pooled within each two-arm comparison, centered at pooled mean",
+    "inference": "HC2, supplementary only, both contrasts",
+    "regression_interactions": "assignment by each centered baseline",
+    "regression": ["history", "recency"],
+    "simulation_trials": 500,
+    "n_per_arm": 200,
+    "correlations": [0, 0.5, 0.9],
+    "effects": [0, 0.2]
+  }
+}

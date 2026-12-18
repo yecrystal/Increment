@@ -1,0 +1,11 @@
+# Hillstrom source review · 2026-12-17
+
+Kevin Hillstrom's [March 20, 2008 challenge](https://blog.minethatdata.com/2008/03/) invites readers to save the CSV, analyze it and share findings. The [May follow-up](https://blog.minethatdata.com/2008/05/best-answer-e-mail-analytics-challenge.html) continues to invite attempts after the contest. Use the published file for local challenge analysis and report only reviewed aggregates. I found no explicit general-purpose license or permission to redistribute the rows. Keep raw and derived records, row keys and split memberships private. Recheck terms before any broader use. A catalog's documentation license cannot authorize redistribution of this dataset.
+
+The publisher describes customers who bought within the previous year, random assignment in thirds to two merchandise emails or no email, and a two-week outcome window. The [TensorFlow catalog](https://www.tensorflow.org/datasets/catalog/hillstrom) corroborates this design. The CSV's segment is treated as assignment under that account. Delivery, opening, actual exposure, randomization implementation, cluster identity, exact dates and contact costs are unavailable. The release date labels the source version and does not date the experiment.
+
+## Provenance and replay
+
+Run `make acquire` to retrieve the [author's CSV](http://www.minethatdata.com/Kevin_Hillstrom_MineThatData_E-MailAnalytics_DataMiningChallenge_2008.03.20.csv) or verify the existing snapshot. HTTPS certificate verification failed on the publisher host during review. The original public URL uses HTTP. The adapter checks the independently [published SHA-256](https://uplift-sklearn.readthedocs.io/en/latest/_modules/libuplift/datasets/Hillstrom.html) before decoding any CSV and rejects redirects or changed bytes. No credentials are sent. Stop for review on a mismatch. Version the adapter and protocol separately for a different source.
+
+Local files under `data/raw/hillstrom/2008-03-20/` are read-only and include the retrieval receipt. The [public manifest](../data/manifests/hillstrom.json) records this run. Subsequent downloads have their own local timestamp. Compare hashes and counts, leaving publication of metadata to review. No data downloads in CI. Tests use small, explicitly synthetic records built in memory. No Criteo acquisition or model benchmark is included.

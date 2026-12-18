@@ -1,0 +1,10 @@
+flowchart LR
+    X[Prior behavior X] --> T[Assignment T]
+    X --> Y[Outcome Y]
+    T --> Y
+    T --> V[Exposure or mediator V]
+    V --> Y
+    T --> S[Post-campaign selection S]
+    Y --> S
+    U[Hidden preference U] -.-> T
+    U -.-> Y

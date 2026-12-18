@@ -1,0 +1,20 @@
+{
+  "hashes": {
+    "configs/targeting.json": "1dadb46494666109759bb9777764e0fc46a2a5070274a33c937e8d43758b1128",
+    "data/manifests/hillstrom_split_v1.json": "c70f18268c26988c4723e42b14d71ec4ee40fd38af386f8e768e8b2ced360eaf",
+    "src/increment/policy/optimize.py": "c783ac9e8b60d0da0ef7ea02fbd042362c633a29a9840c6a9322d3f2120b2685",
+    "src/increment/uplift/evaluate.py": "c0085d9e4d860d765a483f129fb29373a3fc8a01d2f7c30b03ca4d93b3e894c8",
+    "src/increment/uplift/forest.py": "0df9597f6460c8b5e6d2da19f8a04212d4f6043c11c85ec4fc046fed97eed201",
+    "src/increment/uplift/meta_learners.py": "8fa297b39812e5d8312af9260eb1eb8b56d9a4ff00418af8e00b594ee2b6933c",
+    "src/increment/uplift/study.py": "4beacf739cf95627c67679c766efdb2350628aa707c7e992101891107864fe52"
+  },
+  "leaf": 200,
+  "selected": "s",
+  "signature": "8171a4575cc54e663cbe8f0880e2dc56d04d30e698535dc5f4beb5d8159a87cb",
+  "versions": {
+    "econml": "0.17.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1"
+  }
+}

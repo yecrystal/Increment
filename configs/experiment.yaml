@@ -1,0 +1,30 @@
+protocol: hillstrom-v1
+snapshot_sha256: 0e5893329d8b93cefecc571777672028290ab69865718020c78c7284f291aece
+unit: snapshot_record
+window_days: 14
+assignment: segment
+control: No E-Mail
+primary: Mens E-Mail
+secondary: Womens E-Mail
+endpoint: conversion
+secondary_endpoint: spend
+multiplicity: Holm
+alpha: 0.05
+sides: 2
+baseline_features: [recency, history_segment, history, mens, womens, zip_code, newbie, channel]
+missing_rule: quarantine_and_block
+split:
+  seed: increment-hillstrom-v1-20261217
+  percentages:
+    train: 40
+    validation: 15
+    confirmatory: 25
+    policy_test: 20
+prospective:
+  power: 0.80
+  allocation: [1, 1, 1]
+  baseline_conversion: null
+  absolute_mde: null
+  budget: null
+  contact_cost: null
+  illustrative_coverage: 0.20

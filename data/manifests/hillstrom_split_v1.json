@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "confirmatory": 16000,
+    "policy_test": 12800,
+    "train": 25600,
+    "validation": 9600
+  },
+  "definitions": {
+    "configs/experiment.yaml": "2fa4bf1c09372ab548ddd29de194af4a7b3e011b541eaa43fa18d622d2517426",
+    "database/schema.sql": "715a1e9593bcc330cc87e01c56ab0a92ee943187b7d8be3e9f3f73ce6bb7774e",
+    "docs/data_dictionary.md": "f9e1e95c9f8401517f23afcde48fbfcbd0122c2dfca110b48ea2fd632aefac2e",
+    "docs/experiment_protocol.md": "f8facaeff2100354f893fe0a3bcfade13a8d35a03a27e81aa01a906d90306367"
+  },
+  "membership_sha256": "0cdb394948b3ed4aec725f49bb510ad193721a5ee87ccf2c4356108d20478b4d",
+  "protocol": "hillstrom-v1",
+  "source_sha256": "0e5893329d8b93cefecc571777672028290ab69865718020c78c7284f291aece",
+  "training_sha256": "7aef9eba09c40a291c527af21865bff536567ac5bdefe3f327b362ddbf63a9dc"
+}

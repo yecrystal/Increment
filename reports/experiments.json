@@ -1,0 +1,1045 @@
+{
+  "version": "experiments-v1",
+  "config_sha256": "122ab622d658ac2c6836480adede5adc82ba1e89758a9127d60659904ab1dda5",
+  "design_sha256": "c70f18268c26988c4723e42b14d71ec4ee40fd38af386f8e768e8b2ced360eaf",
+  "snapshot_sha256": "0e5893329d8b93cefecc571777672028290ab69865718020c78c7284f291aece",
+  "split": "confirmatory",
+  "n": 16000,
+  "seed": 7112026,
+  "power": {
+    "baseline": 0.02,
+    "mde": 0.005,
+    "alpha": 0.025,
+    "power": 0.8,
+    "ratio": 1,
+    "sd_control": 8,
+    "sd_treatment": 10,
+    "mean_mde": 0.5,
+    "simulations": 20000,
+    "n_control": 16723,
+    "n_treatment": 16723,
+    "welch_counts": [
+      6237,
+      6237
+    ],
+    "curve": [
+      {
+        "n_control": 4181,
+        "n_treatment": 4181,
+        "power": 0.24204242972246023
+      },
+      {
+        "n_control": 8362,
+        "n_treatment": 8362,
+        "power": 0.47552855489894114
+      },
+      {
+        "n_control": 12543,
+        "n_treatment": 12543,
+        "power": 0.6659028480135882
+      },
+      {
+        "n_control": 16723,
+        "n_treatment": 16723,
+        "power": 0.8000048324890242
+      },
+      {
+        "n_control": 20904,
+        "n_treatment": 20904,
+        "power": 0.8860141574467446
+      },
+      {
+        "n_control": 25085,
+        "n_treatment": 25085,
+        "power": 0.9375644995415684
+      },
+      {
+        "n_control": 33446,
+        "n_treatment": 33446,
+        "power": 0.9829466379231145
+      }
+    ],
+    "synthetic": {
+      "null": {
+        "rejected": 478,
+        "rate": 0.0239,
+        "mc_interval": [
+          0.02187286093253466,
+          0.02610999580008816
+        ]
+      },
+      "alternative": {
+        "rejected": 16120,
+        "rate": 0.806,
+        "mc_interval": [
+          0.8004611841412828,
+          0.8114212897923813
+        ]
+      }
+    }
+  },
+  "assignment_demo": {
+    "Womens E-Mail": 995,
+    "No E-Mail": 1012,
+    "Mens E-Mail": 993
+  },
+  "diagnostics": {
+    "counts": {
+      "No E-Mail": 5276,
+      "Mens E-Mail": 5326,
+      "Womens E-Mail": 5398
+    },
+    "srm_method": "Pearson chi-square",
+    "srm_p": 0.4939850625521838,
+    "max_abs_smd": 0.034005118586387786,
+    "missing": 0,
+    "missing_by_arm": {
+      "No E-Mail": 0,
+      "Mens E-Mail": 0,
+      "Womens E-Mail": 0
+    },
+    "exposure": {
+      "No E-Mail": {
+        "known": 0,
+        "exposed": null
+      },
+      "Mens E-Mail": {
+        "known": 0,
+        "exposed": null
+      },
+      "Womens E-Mail": {
+        "known": 0,
+        "exposed": null
+      }
+    },
+    "balance": [
+      {
+        "feature": "recency",
+        "means": [
+          5.747725549658832,
+          5.758167480285392,
+          5.809373842163764
+        ],
+        "smd": [
+          0.0029864071986353447,
+          0.017630593311303955
+        ]
+      },
+      {
+        "feature": "history_segment = 1) $0 - $100",
+        "means": [
+          0.34931766489764976,
+          0.3623732632369508,
+          0.35068543905150057
+        ],
+        "smd": [
+          0.02726907670898538,
+          0.002867365123495229
+        ]
+      },
+      {
+        "feature": "history_segment = 2) $100 - $200",
+        "means": [
+          0.2318043972706596,
+          0.21761171610965077,
+          0.230455724342349
+        ],
+        "smd": [
+          -0.034005118586387786,
+          -0.00319898232846181
+        ]
+      },
+      {
+        "feature": "history_segment = 3) $200 - $350",
+        "means": [
+          0.19484457922668688,
+          0.19564401051445737,
+          0.19284920340866987
+        ],
+        "smd": [
+          0.002016597321597099,
+          -0.0050471615149933445
+        ]
+      },
+      {
+        "feature": "history_segment = 4) $350 - $500",
+        "means": [
+          0.09685367702805156,
+          0.09800976342470898,
+          0.10337161911819193
+        ],
+        "smd": [
+          0.003898162420719775,
+          0.021714851702710168
+        ]
+      },
+      {
+        "feature": "history_segment = 5) $500 - $750",
+        "means": [
+          0.0803639120545868,
+          0.07285016898235074,
+          0.07854761022600963
+        ],
+        "smd": [
+          -0.02825082092884305,
+          -0.006715289486722701
+        ]
+      },
+      {
+        "feature": "history_segment = 6) $750 - $1,000",
+        "means": [
+          0.028051554207733132,
+          0.03229440480660909,
+          0.027973323453130788
+        ],
+        "smd": [
+          0.024802413538494217,
+          -0.0004740574985320953
+        ]
+      },
+      {
+        "feature": "history_segment = 7) $1,000 +",
+        "means": [
+          0.018764215314632297,
+          0.02121667292527225,
+          0.0161170804001482
+        ],
+        "smd": [
+          0.017520675393847135,
+          -0.020220730521595467
+        ]
+      },
+      {
+        "feature": "history",
+        "means": [
+          240.11185367702808,
+          243.04837213668793,
+          239.19667839940718
+        ],
+        "smd": [
+          0.011604661228764501,
+          -0.0036992852739001804
+        ]
+      },
+      {
+        "feature": "mens = False",
+        "means": [
+          0.4469294920394238,
+          0.4536237326323695,
+          0.4510929974064468
+        ],
+        "smd": [
+          0.013454215367026456,
+          0.008369938370786267
+        ]
+      },
+      {
+        "feature": "mens = True",
+        "means": [
+          0.5530705079605762,
+          0.5463762673676305,
+          0.5489070025935532
+        ],
+        "smd": [
+          -0.013454215367026567,
+          -0.008369938370786267
+        ]
+      },
+      {
+        "feature": "womens = False",
+        "means": [
+          0.4495830174374526,
+          0.4446113405933158,
+          0.4516487587995554
+        ],
+        "smd": [
+          -0.009998664222699561,
+          0.004151402927086971
+        ]
+      },
+      {
+        "feature": "womens = True",
+        "means": [
+          0.5504169825625473,
+          0.5553886594066841,
+          0.5483512412004447
+        ],
+        "smd": [
+          0.009998664222699561,
+          -0.004151402927086748
+        ]
+      },
+      {
+        "feature": "zip_code = Rural",
+        "means": [
+          0.14594389689158455,
+          0.15245963199399173,
+          0.14727676917376806
+        ],
+        "smd": [
+          0.018286910608251793,
+          0.0037678415658344414
+        ]
+      },
+      {
+        "feature": "zip_code = Surburban",
+        "means": [
+          0.4501516300227445,
+          0.4508073601201652,
+          0.45387180437198965
+        ],
+        "smd": [
+          0.0013178160085506494,
+          0.007474207464948964
+        ]
+      },
+      {
+        "feature": "zip_code = Urban",
+        "means": [
+          0.40390447308567096,
+          0.39673300788584304,
+          0.3988514264542423
+        ],
+        "smd": [
+          -0.014635762641418162,
+          -0.010307783012587706
+        ]
+      },
+      {
+        "feature": "newbie = False",
+        "means": [
+          0.49469294920394236,
+          0.4998122418325197,
+          0.49629492404594294
+        ],
+        "smd": [
+          0.010237908181823121,
+          0.0032037836838116947
+        ]
+      },
+      {
+        "feature": "newbie = True",
+        "means": [
+          0.5053070507960576,
+          0.5001877581674803,
+          0.5037050759540571
+        ],
+        "smd": [
+          -0.010237908181823121,
+          -0.0032037836838115837
+        ]
+      },
+      {
+        "feature": "channel = Multichannel",
+        "means": [
+          0.1264215314632297,
+          0.12373263236950807,
+          0.11967395331604298
+        ],
+        "smd": [
+          -0.008127619336269721,
+          -0.0205402309483534
+        ]
+      },
+      {
+        "feature": "channel = Phone",
+        "means": [
+          0.4342304776345716,
+          0.4395418700713481,
+          0.44794368284549835
+        ],
+        "smd": [
+          0.010707581835717876,
+          0.027618841081163498
+        ]
+      },
+      {
+        "feature": "channel = Web",
+        "means": [
+          0.4393479909021986,
+          0.4367254975591438,
+          0.4323823638384587
+        ],
+        "smd": [
+          -0.005285252151441061,
+          -0.01404632437138514
+        ]
+      }
+    ],
+    "issues": [],
+    "passed": true
+  },
+  "arms": [
+    {
+      "arm": "No E-Mail",
+      "n": 5276,
+      "conversions": 29,
+      "conversion": 0.005496588324488249,
+      "spend": 0.6036846095526914
+    },
+    {
+      "arm": "Mens E-Mail",
+      "n": 5326,
+      "conversions": 67,
+      "conversion": 0.012579797221179122,
+      "spend": 1.5091306796845665
+    },
+    {
+      "arm": "Womens E-Mail",
+      "n": 5398,
+      "conversions": 51,
+      "conversion": 0.009447943682845497,
+      "spend": 1.2153427195257502
+    }
+  ],
+  "effects": [
+    {
+      "arm": "Mens E-Mail",
+      "metric": "conversion",
+      "method": "Pooled z",
+      "n_treatment": 5326,
+      "n_control": 5276,
+      "difference": 0.007083208896690873,
+      "low": 0.0035086972696005826,
+      "high": 0.010837434627406934,
+      "relative": 1.2886555220324498,
+      "p": 0.00011828089125543932,
+      "holm_p": 0.00023656178251087865
+    },
+    {
+      "arm": "Womens E-Mail",
+      "metric": "conversion",
+      "method": "Pooled z",
+      "n_treatment": 5398,
+      "n_control": 5276,
+      "difference": 0.0039513553583572485,
+      "low": 0.0006685705015554693,
+      "high": 0.0073414714240858745,
+      "relative": 0.7188741679549256,
+      "p": 0.01795795801292036,
+      "holm_p": 0.01795795801292036
+    },
+    {
+      "arm": "Mens E-Mail",
+      "metric": "spend",
+      "method": "Welch",
+      "n_treatment": 5326,
+      "n_control": 5276,
+      "difference": 0.9054460701318751,
+      "low": 0.3245247679498082,
+      "high": 1.486367372313942,
+      "relative": 1.4998660820635763,
+      "p": 0.002255022153025314,
+      "holm_p": null
+    },
+    {
+      "arm": "Womens E-Mail",
+      "metric": "spend",
+      "method": "Welch",
+      "n_treatment": 5398,
+      "n_control": 5276,
+      "difference": 0.6116581099730588,
+      "low": 0.081420628275093,
+      "high": 1.1418955916710245,
+      "relative": 1.0132080564821346,
+      "p": 0.02376833514450495,
+      "holm_p": null
+    }
+  ],
+  "resampling": [
+    {
+      "arm": "Mens E-Mail",
+      "metric": "conversion",
+      "difference": 0.007083208896690873,
+      "low": 0.003512156024617245,
+      "high": 0.010657731522617672,
+      "draws": 4999,
+      "permutation_p": 0.0004,
+      "mc_interval": [
+        3.5312846183135954e-05,
+        0.0011323153644600037
+      ],
+      "bootstrap_se": 0.0017990817172700154
+    },
+    {
+      "arm": "Womens E-Mail",
+      "metric": "conversion",
+      "difference": 0.0039513553583572485,
+      "low": 0.0007371422768829383,
+      "high": 0.007307342370647484,
+      "draws": 4999,
+      "permutation_p": 0.021,
+      "mc_interval": [
+        0.01720000634080383,
+        0.02514422154736732
+      ],
+      "bootstrap_se": 0.0016907630667841935
+    },
+    {
+      "arm": "Mens E-Mail",
+      "metric": "spend",
+      "difference": 0.9054460701318751,
+      "low": 0.3457571786182311,
+      "high": 1.4852853193184223,
+      "draws": 4999,
+      "permutation_p": 0.001,
+      "mc_interval": [
+        0.00031120922647097555,
+        0.002055737421381718
+      ],
+      "bootstrap_se": 0.2921273980413652
+    },
+    {
+      "arm": "Womens E-Mail",
+      "metric": "spend",
+      "difference": 0.6116581099730588,
+      "low": 0.07077684210252785,
+      "high": 1.132863577572465,
+      "draws": 4999,
+      "permutation_p": 0.0222,
+      "mc_interval": [
+        0.018289873927771434,
+        0.026452990834818828
+      ],
+      "bootstrap_se": 0.27209628065375674
+    }
+  ],
+  "adjustment": [
+    {
+      "arm": "Mens E-Mail",
+      "metric": "conversion",
+      "method": "ITT",
+      "difference": 0.00708320889669108,
+      "se": 0.0018354739063041788,
+      "low": 0.003485746145771844,
+      "high": 0.010680671647610315,
+      "theta": null,
+      "variance_ratio": 1.0
+    },
+    {
+      "arm": "Mens E-Mail",
+      "metric": "conversion",
+      "method": "CUPED",
+      "difference": 0.00705703203597718,
+      "se": 0.0018349627337051438,
+      "low": 0.0034605711649419364,
+      "high": 0.010653492907012424,
+      "theta": 8.914250352417106e-06,
+      "variance_ratio": 0.99944308506108
+    },
+    {
+      "arm": "Mens E-Mail",
+      "metric": "conversion",
+      "method": "Interacted OLS",
+      "difference": 0.007080076791340957,
+      "se": 0.001833607953805621,
+      "low": 0.0034862712401157576,
+      "high": 0.010673882342566157,
+      "theta": null,
+      "variance_ratio": 0.997967822889169
+    },
+    {
+      "arm": "Womens E-Mail",
+      "metric": "conversion",
+      "method": "ITT",
+      "difference": 0.0039513553583571705,
+      "se": 0.0016644314463377036,
+      "low": 0.0006891296687993602,
+      "high": 0.007213581047914981,
+      "theta": null,
+      "variance_ratio": 1.0
+    },
+    {
+      "arm": "Womens E-Mail",
+      "metric": "conversion",
+      "method": "CUPED",
+      "difference": 0.003960977742648697,
+      "se": 0.0016636799589691551,
+      "low": 0.0007002249412680784,
+      "high": 0.0072217305440293155,
+      "theta": 1.051425287246006e-05,
+      "variance_ratio": 0.9990972079712837
+    },
+    {
+      "arm": "Womens E-Mail",
+      "metric": "conversion",
+      "method": "Interacted OLS",
+      "difference": 0.004001353997575032,
+      "se": 0.0016616058245039643,
+      "low": 0.0007446664250452808,
+      "high": 0.0072580415701047835,
+      "theta": null,
+      "variance_ratio": 0.9966075822687951
+    },
+    {
+      "arm": "Mens E-Mail",
+      "metric": "spend",
+      "method": "ITT",
+      "difference": 0.9054460701319011,
+      "se": 0.2963542741449433,
+      "low": 0.3246023661433026,
+      "high": 1.4862897741204997,
+      "theta": null,
+      "variance_ratio": 1.0
+    },
+    {
+      "arm": "Mens E-Mail",
+      "metric": "spend",
+      "method": "CUPED",
+      "difference": 0.9027466598794778,
+      "se": 0.2963212531787926,
+      "low": 0.3219676757952693,
+      "high": 1.4835256439636861,
+      "theta": 0.000919255332294495,
+      "variance_ratio": 0.9997771644996003
+    },
+    {
+      "arm": "Mens E-Mail",
+      "metric": "spend",
+      "method": "Interacted OLS",
+      "difference": 0.905139306183058,
+      "se": 0.29557441812146606,
+      "low": 0.3258240919136015,
+      "high": 1.4844545204525146,
+      "theta": null,
+      "variance_ratio": 0.9947439264678128
+    },
+    {
+      "arm": "Womens E-Mail",
+      "metric": "spend",
+      "method": "ITT",
+      "difference": 0.6116581099730467,
+      "se": 0.270501060233488,
+      "low": 0.08148577413551039,
+      "high": 1.141830445810583,
+      "theta": null,
+      "variance_ratio": 1.0
+    },
+    {
+      "arm": "Womens E-Mail",
+      "metric": "spend",
+      "method": "CUPED",
+      "difference": 0.6121219068577844,
+      "se": 0.2704906116684198,
+      "low": 0.08197004983147194,
+      "high": 1.142273763884097,
+      "theta": 0.0005067847614323174,
+      "variance_ratio": 0.9999227480789734
+    },
+    {
+      "arm": "Womens E-Mail",
+      "metric": "spend",
+      "method": "Interacted OLS",
+      "difference": 0.6184913095744222,
+      "se": 0.2707763978673713,
+      "low": 0.08777932189088622,
+      "high": 1.1492032972579582,
+      "theta": null,
+      "variance_ratio": 1.002036796188439
+    }
+  ],
+  "synthetic": {
+    "resampling": [
+      {
+        "n_per_arm": 100,
+        "p0": 0.03,
+        "p1": 0.03,
+        "coverage": 0.95,
+        "coverage_interval": [
+          0.9272318388284524,
+          0.9659062547561506
+        ],
+        "rejection": 0.006,
+        "rejection_interval": [
+          0.0020425962719602384,
+          0.01749025210405337
+        ],
+        "mean_width": 0.09058900000000002
+      },
+      {
+        "n_per_arm": 100,
+        "p0": 0.03,
+        "p1": 0.05,
+        "coverage": 0.94,
+        "coverage_interval": [
+          0.9156389368747803,
+          0.9576516435190537
+        ],
+        "rejection": 0.07,
+        "rejection_interval": [
+          0.050759742945018095,
+          0.09579718985191683
+        ],
+        "mean_width": 0.10282
+      },
+      {
+        "n_per_arm": 1000,
+        "p0": 0.03,
+        "p1": 0.03,
+        "coverage": 0.938,
+        "coverage_interval": [
+          0.9133402868983618,
+          0.9559807908573185
+        ],
+        "rejection": 0.044,
+        "rejection_interval": [
+          0.02923395562860719,
+          0.06571944287232845
+        ],
+        "mean_width": 0.0294589
+      },
+      {
+        "n_per_arm": 1000,
+        "p0": 0.03,
+        "p1": 0.05,
+        "coverage": 0.952,
+        "coverage_interval": [
+          0.92957280316411,
+          0.9675347930586468
+        ],
+        "rejection": 0.634,
+        "rejection_interval": [
+          0.5909042816385175,
+          0.6750523951177865
+        ],
+        "mean_width": 0.0338819
+      }
+    ],
+    "adjustment": [
+      {
+        "method": "ITT",
+        "correlation": 0,
+        "effect": 0,
+        "variance": 0.010313449913380771,
+        "variance_ratio": 1.0,
+        "equivalent_reduction": 0.0,
+        "bias": -0.002965227146769677,
+        "bias_mcse": 0.004541684690372235,
+        "coverage": 0.954,
+        "coverage_interval": [
+          0.9319222072317267,
+          0.9691548916291838
+        ]
+      },
+      {
+        "method": "CUPED",
+        "correlation": 0,
+        "effect": 0,
+        "variance": 0.01031790202604826,
+        "variance_ratio": 1.000431680252959,
+        "equivalent_reduction": -0.00043168025295892143,
+        "bias": -0.0028585137457825707,
+        "bias_mcse": 0.00454266486240142,
+        "coverage": 0.954,
+        "coverage_interval": [
+          0.9319222072317267,
+          0.9691548916291838
+        ]
+      },
+      {
+        "method": "Interacted OLS",
+        "correlation": 0,
+        "effect": 0,
+        "variance": 0.010433936733090466,
+        "variance_ratio": 1.0116824942886837,
+        "equivalent_reduction": -0.011682494288683731,
+        "bias": -0.0028296784386024685,
+        "bias_mcse": 0.004568136760888506,
+        "coverage": 0.956,
+        "coverage_interval": [
+          0.9342805571276716,
+          0.9707660443713928
+        ]
+      },
+      {
+        "method": "ITT",
+        "correlation": 0,
+        "effect": 0.2,
+        "variance": 0.010138052112872952,
+        "variance_ratio": 1.0,
+        "equivalent_reduction": 0.0,
+        "bias": -0.00544880852404242,
+        "bias_mcse": 0.004502899535382274,
+        "coverage": 0.95,
+        "coverage_interval": [
+          0.9272318388284524,
+          0.9659062547561506
+        ]
+      },
+      {
+        "method": "CUPED",
+        "correlation": 0,
+        "effect": 0.2,
+        "variance": 0.010093379614741908,
+        "variance_ratio": 0.9955935817222402,
+        "equivalent_reduction": 0.004406418277759783,
+        "bias": -0.006280303377639768,
+        "bias_mcse": 0.004492967752998436,
+        "coverage": 0.948,
+        "coverage_interval": [
+          0.9248988560621544,
+          0.9642697348842947
+        ]
+      },
+      {
+        "method": "Interacted OLS",
+        "correlation": 0,
+        "effect": 0.2,
+        "variance": 0.010153564615794886,
+        "variance_ratio": 1.0015301265715764,
+        "equivalent_reduction": -0.0015301265715763623,
+        "bias": -0.005561819697107256,
+        "bias_mcse": 0.004506343221680942,
+        "coverage": 0.944,
+        "coverage_interval": [
+          0.920255206353293,
+          0.9609743793168485
+        ]
+      },
+      {
+        "method": "ITT",
+        "correlation": 0.5,
+        "effect": 0,
+        "variance": 0.010925018688820945,
+        "variance_ratio": 1.0,
+        "equivalent_reduction": 0.0,
+        "bias": -0.00938161441836563,
+        "bias_mcse": 0.0046744023551296785,
+        "coverage": 0.928,
+        "coverage_interval": [
+          0.9019315959830375,
+          0.9475419685818739
+        ]
+      },
+      {
+        "method": "CUPED",
+        "correlation": 0.5,
+        "effect": 0,
+        "variance": 0.007805808120000146,
+        "variance_ratio": 0.7144892235275955,
+        "equivalent_reduction": 0.2855107764724045,
+        "bias": -0.0071254268525315426,
+        "bias_mcse": 0.003951153785921309,
+        "coverage": 0.938,
+        "coverage_interval": [
+          0.9133402868983618,
+          0.9559807908573185
+        ]
+      },
+      {
+        "method": "Interacted OLS",
+        "correlation": 0.5,
+        "effect": 0,
+        "variance": 0.007933151214279633,
+        "variance_ratio": 0.7261453220576412,
+        "equivalent_reduction": 0.27385467794235885,
+        "bias": -0.007047815230166016,
+        "bias_mcse": 0.0039832527447501076,
+        "coverage": 0.942,
+        "coverage_interval": [
+          0.917943812143745,
+          0.9593162708882428
+        ]
+      },
+      {
+        "method": "ITT",
+        "correlation": 0.5,
+        "effect": 0.2,
+        "variance": 0.010040355343161458,
+        "variance_ratio": 1.0,
+        "equivalent_reduction": 0.0,
+        "bias": -0.001700917810741831,
+        "bias_mcse": 0.004481150598487281,
+        "coverage": 0.956,
+        "coverage_interval": [
+          0.9342805571276716,
+          0.9707660443713928
+        ]
+      },
+      {
+        "method": "CUPED",
+        "correlation": 0.5,
+        "effect": 0.2,
+        "variance": 0.007391867600936783,
+        "variance_ratio": 0.7362157362260515,
+        "equivalent_reduction": 0.2637842637739485,
+        "bias": -0.001440796769776348,
+        "bias_mcse": 0.0038449623147533665,
+        "coverage": 0.954,
+        "coverage_interval": [
+          0.9319222072317267,
+          0.9691548916291838
+        ]
+      },
+      {
+        "method": "Interacted OLS",
+        "correlation": 0.5,
+        "effect": 0.2,
+        "variance": 0.007450885128522197,
+        "variance_ratio": 0.7420937679857154,
+        "equivalent_reduction": 0.25790623201428464,
+        "bias": -0.0012987762005007564,
+        "bias_mcse": 0.003860281111142606,
+        "coverage": 0.954,
+        "coverage_interval": [
+          0.9319222072317267,
+          0.9691548916291838
+        ]
+      },
+      {
+        "method": "ITT",
+        "correlation": 0.9,
+        "effect": 0,
+        "variance": 0.009979304298497041,
+        "variance_ratio": 1.0,
+        "equivalent_reduction": 0.0,
+        "bias": 0.004357357634392148,
+        "bias_mcse": 0.004467505858641271,
+        "coverage": 0.948,
+        "coverage_interval": [
+          0.9248988560621544,
+          0.9642697348842947
+        ]
+      },
+      {
+        "method": "CUPED",
+        "correlation": 0.9,
+        "effect": 0,
+        "variance": 0.0018212849511716164,
+        "variance_ratio": 0.18250620451025987,
+        "equivalent_reduction": 0.8174937954897401,
+        "bias": 0.0011341946122508974,
+        "bias_mcse": 0.001908551781415226,
+        "coverage": 0.952,
+        "coverage_interval": [
+          0.92957280316411,
+          0.9675347930586468
+        ]
+      },
+      {
+        "method": "Interacted OLS",
+        "correlation": 0.9,
+        "effect": 0,
+        "variance": 0.001844597642770303,
+        "variance_ratio": 0.18484230840100882,
+        "equivalent_reduction": 0.8151576915989912,
+        "bias": 0.0011864450902456269,
+        "bias_mcse": 0.0019207278010016427,
+        "coverage": 0.952,
+        "coverage_interval": [
+          0.92957280316411,
+          0.9675347930586468
+        ]
+      },
+      {
+        "method": "ITT",
+        "correlation": 0.9,
+        "effect": 0.2,
+        "variance": 0.009645415963346858,
+        "variance_ratio": 1.0,
+        "equivalent_reduction": 0.0,
+        "bias": 0.000607407841555746,
+        "bias_mcse": 0.004392132958676651,
+        "coverage": 0.952,
+        "coverage_interval": [
+          0.92957280316411,
+          0.9675347930586468
+        ]
+      },
+      {
+        "method": "CUPED",
+        "correlation": 0.9,
+        "effect": 0.2,
+        "variance": 0.001868596005444379,
+        "variance_ratio": 0.1937289187470144,
+        "equivalent_reduction": 0.8062710812529856,
+        "bias": 0.0014456690288790763,
+        "bias_mcse": 0.001933181835960797,
+        "coverage": 0.95,
+        "coverage_interval": [
+          0.9272318388284524,
+          0.9659062547561506
+        ]
+      },
+      {
+        "method": "Interacted OLS",
+        "correlation": 0.9,
+        "effect": 0.2,
+        "variance": 0.0018767016101298717,
+        "variance_ratio": 0.1945692769769025,
+        "equivalent_reduction": 0.8054307230230975,
+        "bias": 0.0018589575230562594,
+        "bias_mcse": 0.001937370181524363,
+        "coverage": 0.952,
+        "coverage_interval": [
+          0.92957280316411,
+          0.9675347930586468
+        ]
+      }
+    ]
+  },
+  "settings": {
+    "version": "experiments-v1",
+    "historical_sample": "confirmatory",
+    "allocation": [
+      1,
+      1,
+      1
+    ],
+    "srm_alpha": 0.01,
+    "smd_review": 0.1,
+    "seed": 7112026,
+    "assignment_salt": "increment-synthetic-demo-v1",
+    "planning": {
+      "baseline": 0.02,
+      "mde": 0.005,
+      "alpha": 0.025,
+      "power": 0.8,
+      "ratio": 1,
+      "sd_control": 8,
+      "sd_treatment": 10,
+      "mean_mde": 0.5,
+      "simulations": 20000
+    },
+    "resampling": {
+      "methods": "independent within-arm percentile bootstrap and two-sided fixed-count permutation under sharp null, both outcomes, supplementary only",
+      "replicates": 4999,
+      "simulation_trials": 500,
+      "simulation_draws": 499,
+      "simulation_sizes": [
+        100,
+        1000
+      ],
+      "control": 0.03,
+      "treatments": [
+        0.03,
+        0.05
+      ]
+    },
+    "adjustment": {
+      "outcomes": [
+        "conversion",
+        "spend"
+      ],
+      "cuped": "history",
+      "slope": "pooled within each two-arm comparison, centered at pooled mean",
+      "inference": "HC2, supplementary only, both contrasts",
+      "regression_interactions": "assignment by each centered baseline",
+      "regression": [
+        "history",
+        "recency"
+      ],
+      "simulation_trials": 500,
+      "n_per_arm": 200,
+      "correlations": [
+        0,
+        0.5,
+        0.9
+      ],
+      "effects": [
+        0,
+        0.2
+      ]
+    }
+  }
+}
